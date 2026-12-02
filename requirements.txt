@@ -1,0 +1,10 @@
+requests
+curl_cffi>=0.17,<0.18
+beautifulsoup4
+lxml
+pypdf
+pydantic
+flask
+jinja2
+python-dotenv
+tzdata

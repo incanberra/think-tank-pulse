@@ -1,0 +1,495 @@
+[
+    {
+        "id": "center-for-strategic-and-international-studies-c",
+        "name": "Center for Strategic and International Studies (CSIS)",
+        "domain": "csis.org",
+        "url": "https://www.csis.org/",
+        "rssUrl": null,
+        "baseUrl": "https://www.csis.org/",
+        "indexPaths": [
+            "/"
+        ],
+        "contentPathPatterns": [],
+        "nativeAlongsideFeed": false,
+        "region": "United States",
+        "defaultFocus": "Geoeconomics, Tech & Supply Chains",
+        "discoveryMode": "Native Index/Sitemap",
+        "enabled": true
+    },
+    {
+        "id": "council-on-foreign-relations-cfr",
+        "name": "Council on Foreign Relations (CFR)",
+        "domain": "cfr.org",
+        "url": "https://www.cfr.org/feed",
+        "rssUrl": "https://www.cfr.org/feed",
+        "baseUrl": "https://cfr.org/",
+        "indexPaths": [],
+        "contentPathPatterns": [],
+        "nativeAlongsideFeed": false,
+        "region": "United States",
+        "defaultFocus": "Foreign Policy & Trade",
+        "discoveryMode": "RSS",
+        "enabled": true
+    },
+    {
+        "id": "atlantic-council",
+        "name": "Atlantic Council",
+        "domain": "atlanticcouncil.org",
+        "url": "https://www.atlanticcouncil.org/feed/",
+        "rssUrl": "https://www.atlanticcouncil.org/feed/",
+        "baseUrl": "https://atlanticcouncil.org/",
+        "indexPaths": [],
+        "contentPathPatterns": [],
+        "nativeAlongsideFeed": false,
+        "region": "United States / Transatlantic",
+        "defaultFocus": "Sanctions, Energy & Geoeconomics",
+        "discoveryMode": "RSS",
+        "enabled": true
+    },
+    {
+        "id": "carnegie-endowment-for-international-peace",
+        "name": "Carnegie Endowment for International Peace",
+        "domain": "carnegieendowment.org",
+        "url": "https://carnegieendowment.org/",
+        "rssUrl": null,
+        "baseUrl": "https://carnegieendowment.org/",
+        "indexPaths": [
+            "/research",
+            "/en/research",
+            "/collections/featured-research",
+            "/events"
+        ],
+        "contentPathPatterns": [],
+        "nativeAlongsideFeed": false,
+        "region": "United States / Global",
+        "defaultFocus": "Tech Policy & Strategic Competition",
+        "discoveryMode": "Native Index/Sitemap",
+        "enabled": true
+    },
+    {
+        "id": "woodrow-wilson-international-center-for-scholars",
+        "name": "Woodrow Wilson International Center for Scholars",
+        "domain": "wilsoncenter.org",
+        "url": "https://www.wilsoncenter.org/",
+        "rssUrl": null,
+        "baseUrl": "https://www.wilsoncenter.org/",
+        "indexPaths": [
+            "/publications",
+            "/articles",
+            "/events"
+        ],
+        "contentPathPatterns": [],
+        "nativeAlongsideFeed": false,
+        "region": "United States",
+        "defaultFocus": "Indo-Pacific, Trade & Resources",
+        "discoveryMode": "Native Index/Sitemap",
+        "enabled": true
+    },
+    {
+        "id": "international-institute-for-strategic-studies-ii",
+        "name": "International Institute for Strategic Studies (IISS)",
+        "domain": "iiss.org",
+        "url": "https://www.iiss.org/",
+        "rssUrl": null,
+        "baseUrl": "https://www.iiss.org/",
+        "indexPaths": [
+            "/online-analysis/",
+            "/publications/",
+            "/research-paper/",
+            "/events/"
+        ],
+        "contentPathPatterns": [],
+        "nativeAlongsideFeed": false,
+        "region": "United Kingdom",
+        "defaultFocus": "Defence Industry & Strategic Security",
+        "discoveryMode": "Native Index/Sitemap",
+        "enabled": true
+    },
+    {
+        "id": "royal-united-services-institute-rusi",
+        "name": "Royal United Services Institute (RUSI)",
+        "domain": "rusi.org",
+        "url": "https://www.rusi.org/",
+        "rssUrl": null,
+        "baseUrl": "https://www.rusi.org/",
+        "indexPaths": [
+            "/explore-our-research/publications",
+            "/explore-our-research/commentary",
+            "/events"
+        ],
+        "contentPathPatterns": [],
+        "nativeAlongsideFeed": false,
+        "region": "United Kingdom",
+        "defaultFocus": "Sanctions, Illicit Finance & Cyber",
+        "discoveryMode": "Native Index/Sitemap",
+        "enabled": true
+    },
+    {
+        "id": "chatham-house",
+        "name": "Chatham House",
+        "domain": "chathamhouse.org",
+        "url": "https://www.chathamhouse.org/",
+        "rssUrl": null,
+        "baseUrl": "https://www.chathamhouse.org/",
+        "indexPaths": [
+            "/publications/research-publications",
+            "/publications",
+            "/events",
+            "/comment"
+        ],
+        "contentPathPatterns": [
+            "/20\\d{2}/\\d{2}/[^/]+/?",
+            "/events/.+"
+        ],
+        "nativeAlongsideFeed": false,
+        "region": "United Kingdom",
+        "defaultFocus": "Trade, Resources & Global Economy",
+        "discoveryMode": "Native Index/Sitemap",
+        "enabled": true
+    },
+    {
+        "id": "rand-corporation",
+        "name": "RAND Corporation",
+        "domain": "rand.org",
+        "url": "https://www.rand.org/pubs/new.xml",
+        "rssUrl": "https://www.rand.org/pubs/new.xml",
+        "baseUrl": "https://www.rand.org/",
+        "indexPaths": [
+            "/pubs",
+            "/blog",
+            "/events"
+        ],
+        "contentPathPatterns": [],
+        "nativeAlongsideFeed": true,
+        "region": "United States",
+        "defaultFocus": "Industrial Base, Tech & National Security",
+        "discoveryMode": "RSS + Native",
+        "enabled": true
+    },
+    {
+        "id": "lowy-institute",
+        "name": "Lowy Institute",
+        "domain": "lowyinstitute.org",
+        "url": "https://www.lowyinstitute.org/feed",
+        "rssUrl": "https://www.lowyinstitute.org/feed",
+        "baseUrl": "https://lowyinstitute.org/",
+        "indexPaths": [],
+        "contentPathPatterns": [],
+        "nativeAlongsideFeed": false,
+        "region": "Australia",
+        "defaultFocus": "Indo-Pacific Geoeconomics & Foreign Policy",
+        "discoveryMode": "RSS",
+        "enabled": true
+    },
+    {
+        "id": "australian-strategic-policy-institute-aspi",
+        "name": "Australian Strategic Policy Institute (ASPI)",
+        "domain": "aspistrategist.org.au",
+        "url": "https://www.aspistrategist.org.au/feed/",
+        "rssUrl": "https://www.aspistrategist.org.au/feed/",
+        "baseUrl": "https://aspistrategist.org.au/",
+        "indexPaths": [],
+        "contentPathPatterns": [],
+        "nativeAlongsideFeed": false,
+        "region": "Australia",
+        "defaultFocus": "Critical Tech, Supply Chains & Cyber",
+        "discoveryMode": "RSS",
+        "enabled": true
+    },
+    {
+        "id": "stockholm-international-peace-research-institute",
+        "name": "Stockholm International Peace Research Institute (SIPRI)",
+        "domain": "sipri.org",
+        "url": "https://www.sipri.org/",
+        "rssUrl": null,
+        "baseUrl": "https://www.sipri.org/",
+        "indexPaths": [
+            "/publications",
+            "/commentary",
+            "/media/press-release"
+        ],
+        "contentPathPatterns": [],
+        "nativeAlongsideFeed": false,
+        "region": "Europe",
+        "defaultFocus": "Arms Transfers, Resources & Security",
+        "discoveryMode": "Native Index/Sitemap",
+        "enabled": true
+    },
+    {
+        "id": "center-for-a-new-american-security-cnas",
+        "name": "Center for a New American Security (CNAS)",
+        "domain": "cnas.org",
+        "url": "https://www.cnas.org/",
+        "rssUrl": null,
+        "baseUrl": "https://www.cnas.org/",
+        "indexPaths": [
+            "/publications",
+            "/commentary",
+            "/events"
+        ],
+        "contentPathPatterns": [],
+        "nativeAlongsideFeed": false,
+        "region": "United States",
+        "defaultFocus": "Export Controls, Sanctions & Tech",
+        "discoveryMode": "Native Index/Sitemap",
+        "enabled": true
+    },
+    {
+        "id": "european-council-on-foreign-relations-ecfr",
+        "name": "European Council on Foreign Relations (ECFR)",
+        "domain": "ecfr.eu",
+        "url": "https://ecfr.eu/feed/",
+        "rssUrl": "https://ecfr.eu/feed/",
+        "baseUrl": "https://ecfr.eu/",
+        "indexPaths": [],
+        "contentPathPatterns": [],
+        "nativeAlongsideFeed": false,
+        "region": "Europe",
+        "defaultFocus": "EU Economic Security & De-risking",
+        "discoveryMode": "RSS",
+        "enabled": true
+    },
+    {
+        "id": "hoover-institution",
+        "name": "Hoover Institution",
+        "domain": "hoover.org",
+        "url": "https://www.hoover.org/feed",
+        "rssUrl": "https://www.hoover.org/feed",
+        "baseUrl": "https://hoover.org/",
+        "indexPaths": [],
+        "contentPathPatterns": [],
+        "nativeAlongsideFeed": false,
+        "region": "United States",
+        "defaultFocus": "Economic Policy & China Competition",
+        "discoveryMode": "RSS",
+        "enabled": true
+    },
+    {
+        "id": "hudson-institute",
+        "name": "Hudson Institute",
+        "domain": "hudson.org",
+        "url": "https://www.hudson.org/",
+        "rssUrl": null,
+        "baseUrl": "https://www.hudson.org/",
+        "indexPaths": [
+            "/",
+            "/research",
+            "/events"
+        ],
+        "contentPathPatterns": [
+            "/(?!(?:experts|people|policycenters|about|search|tags|topics|regions|support|donate)/)[a-z][a-z-]+/[^/]+/?"
+        ],
+        "nativeAlongsideFeed": false,
+        "region": "United States",
+        "defaultFocus": "Strategic Competition & Economic Statecraft",
+        "discoveryMode": "Native Index/Sitemap",
+        "enabled": true
+    },
+    {
+        "id": "foreign-policy-research-institute-fpri",
+        "name": "Foreign Policy Research Institute (FPRI)",
+        "domain": "fpri.org",
+        "url": "https://www.fpri.org/",
+        "rssUrl": null,
+        "baseUrl": "https://www.fpri.org/",
+        "indexPaths": [
+            "/articles",
+            "/research",
+            "/events"
+        ],
+        "contentPathPatterns": [],
+        "nativeAlongsideFeed": false,
+        "region": "United States",
+        "defaultFocus": "Eurasia, Indo-Pacific & Geopolitics",
+        "discoveryMode": "Native Index/Sitemap",
+        "enabled": true
+    },
+    {
+        "id": "institute-for-the-study-of-war-isw",
+        "name": "Institute for the Study of War (ISW)",
+        "domain": "understandingwar.org",
+        "url": "https://www.understandingwar.org/",
+        "rssUrl": null,
+        "baseUrl": "https://www.understandingwar.org/",
+        "indexPaths": [
+            "/publications"
+        ],
+        "contentPathPatterns": [],
+        "nativeAlongsideFeed": false,
+        "region": "United States",
+        "defaultFocus": "Conflict, Defence Industry & Energy",
+        "discoveryMode": "Native Index/Sitemap",
+        "enabled": true
+    },
+    {
+        "id": "war-on-the-rocks",
+        "name": "War on the Rocks",
+        "domain": "warontherocks.com",
+        "url": "https://warontherocks.com/feed/",
+        "rssUrl": "https://warontherocks.com/feed/",
+        "baseUrl": "https://warontherocks.com/",
+        "indexPaths": [],
+        "contentPathPatterns": [],
+        "nativeAlongsideFeed": false,
+        "region": "United States",
+        "defaultFocus": "Strategy, Defence Industry & Technology",
+        "discoveryMode": "RSS",
+        "enabled": true
+    },
+    {
+        "id": "national-bureau-of-economic-research-nber",
+        "name": "National Bureau of Economic Research (NBER)",
+        "domain": "nber.org",
+        "url": "https://www.nber.org/rss/new.xml",
+        "rssUrl": "https://www.nber.org/rss/new.xml",
+        "baseUrl": "https://www.nber.org/",
+        "indexPaths": [
+            "/papers",
+            "/books-and-chapters",
+            "/digest"
+        ],
+        "contentPathPatterns": [],
+        "nativeAlongsideFeed": false,
+        "region": "United States",
+        "defaultFocus": "Trade, Macro & Industrial Economics",
+        "discoveryMode": "RSS",
+        "enabled": true
+    },
+    {
+        "id": "rhodium-group",
+        "name": "Rhodium Group",
+        "domain": "rhg.com",
+        "url": "https://rhg.com/",
+        "rssUrl": null,
+        "baseUrl": "https://rhg.com/",
+        "indexPaths": [
+            "/china/research/"
+        ],
+        "contentPathPatterns": [
+            "^/research/[^/]+/?$"
+        ],
+        "nativeAlongsideFeed": false,
+        "region": "United States / Global",
+        "defaultFocus": "China Economy, FDI & Clean-Tech Supply",
+        "discoveryMode": "Native Index/Sitemap",
+        "enabled": true
+    },
+    {
+        "id": "institute-of-geoeconomics-iog",
+        "name": "Institute of Geoeconomics (IOG)",
+        "domain": "instituteofgeoeconomics.org",
+        "url": "https://instituteofgeoeconomics.org/",
+        "rssUrl": null,
+        "baseUrl": "https://instituteofgeoeconomics.org/",
+        "indexPaths": [
+            "/en/research/"
+        ],
+        "contentPathPatterns": [
+            "^/en/research/[^/]+/?$"
+        ],
+        "nativeAlongsideFeed": false,
+        "region": "Japan",
+        "defaultFocus": "Japan & Indo-Pacific Economic Security",
+        "discoveryMode": "Native Index/Sitemap",
+        "enabled": true
+    },
+    {
+        "id": "peterson-institute-for-international-economics-p",
+        "name": "Peterson Institute for International Economics (PIIE)",
+        "domain": "piie.com",
+        "url": "https://www.piie.com/",
+        "rssUrl": null,
+        "baseUrl": "https://www.piie.com/",
+        "indexPaths": [
+            "/research",
+            "/blogs/realtime-economics"
+        ],
+        "contentPathPatterns": [
+            "^/(?:publications/[^/]+|blogs/realtime-economics|research/piie-charts)/\\d{4}/[^/]+/?$"
+        ],
+        "nativeAlongsideFeed": false,
+        "region": "United States",
+        "defaultFocus": "Trade Policy, Sanctions & Currency",
+        "discoveryMode": "Native Index/Sitemap",
+        "enabled": true
+    },
+    {
+        "id": "bruegel",
+        "name": "Bruegel",
+        "domain": "bruegel.org",
+        "url": "https://www.bruegel.org/",
+        "rssUrl": null,
+        "baseUrl": "https://www.bruegel.org/",
+        "indexPaths": [
+            "/publications"
+        ],
+        "contentPathPatterns": [
+            "^/(?:analysis|policy-brief|working-paper|report|memo|essay|external-publication)/[^/]+/?$"
+        ],
+        "nativeAlongsideFeed": false,
+        "region": "Europe",
+        "defaultFocus": "EU Industrial Policy, Energy & Trade",
+        "discoveryMode": "Native Index/Sitemap",
+        "enabled": true
+    },
+    {
+        "id": "mercator-institute-for-china-studies-merics",
+        "name": "Mercator Institute for China Studies (MERICS)",
+        "domain": "merics.org",
+        "url": "https://merics.org/",
+        "rssUrl": null,
+        "baseUrl": "https://merics.org/",
+        "indexPaths": [
+            "/en/analysis",
+            "/en/industrial-policy-and-technology"
+        ],
+        "contentPathPatterns": [
+            "^/en/(?:report|comment|merics-briefs|short-analysis)/[^/]+/?$"
+        ],
+        "nativeAlongsideFeed": false,
+        "region": "Europe",
+        "defaultFocus": "China Industrial Policy & Tech",
+        "discoveryMode": "Native Index/Sitemap",
+        "enabled": true
+    },
+    {
+        "id": "economic-research-institute-for-asean-and-east-a",
+        "name": "Economic Research Institute for ASEAN and East Asia (ERIA)",
+        "domain": "eria.org",
+        "url": "https://www.eria.org/",
+        "rssUrl": null,
+        "baseUrl": "https://www.eria.org/",
+        "indexPaths": [
+            "/publications"
+        ],
+        "contentPathPatterns": [
+            "^/publications/[^/]+/?$"
+        ],
+        "nativeAlongsideFeed": false,
+        "region": "Southeast Asia",
+        "defaultFocus": "ASEAN Supply Chains & Energy",
+        "discoveryMode": "Native Index/Sitemap",
+        "enabled": true
+    },
+    {
+        "id": "iseas-yusof-ishak-institute",
+        "name": "ISEAS–Yusof Ishak Institute",
+        "domain": "iseas.edu.sg",
+        "url": "https://www.iseas.edu.sg/",
+        "rssUrl": null,
+        "baseUrl": "https://www.iseas.edu.sg/",
+        "indexPaths": [
+            "/articles-commentaries/iseas-perspective/",
+            "/category/articles-commentaries/iseas-economics-working-papers/",
+            "/category/articles-commentaries/trends-in-southeast-asia/trends-in-southeast-asia-2026/"
+        ],
+        "contentPathPatterns": [
+            "^/articles-commentaries/(?:iseas-perspective|iseas-economics-working-papers|trends-in-southeast-asia)/[^/]+/?$"
+        ],
+        "nativeAlongsideFeed": false,
+        "region": "Southeast Asia",
+        "defaultFocus": "Southeast Asia Trade & Geopolitics",
+        "discoveryMode": "Native Index/Sitemap",
+        "enabled": true
+    }
+]

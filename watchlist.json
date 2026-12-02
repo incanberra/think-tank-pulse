@@ -1,0 +1,109 @@
+[
+    {
+        "id": "australia",
+        "label": "Australia",
+        "type": "Country",
+        "aliases": [
+            "Australia",
+            "Australian",
+            "Canberra"
+        ]
+    },
+    {
+        "id": "aukus",
+        "label": "AUKUS",
+        "type": "Alliance",
+        "aliases": [
+            "AUKUS"
+        ]
+    },
+    {
+        "id": "taiwan",
+        "label": "Taiwan",
+        "type": "Flashpoint",
+        "aliases": [
+            "Taiwan",
+            "Taiwan Strait",
+            "TSMC"
+        ]
+    },
+    {
+        "id": "quad",
+        "label": "Quad",
+        "type": "Alliance",
+        "aliases": [
+            "the Quad",
+            "Quad summit",
+            "Quad partners",
+            "Quadrilateral Security Dialogue"
+        ]
+    },
+    {
+        "id": "critical-minerals",
+        "label": "Critical Minerals",
+        "type": "Theme",
+        "aliases": [
+            "critical minerals",
+            "rare earths",
+            "rare earth",
+            "gallium",
+            "germanium",
+            "antimony",
+            "graphite"
+        ]
+    },
+    {
+        "id": "export-controls",
+        "label": "Export Controls",
+        "type": "Instrument",
+        "aliases": [
+            "export controls",
+            "export restrictions",
+            "entity list",
+            "dual-use controls"
+        ]
+    },
+    {
+        "id": "semiconductors",
+        "label": "Semiconductors",
+        "type": "Sector",
+        "aliases": [
+            "semiconductor",
+            "semiconductors",
+            "ASML",
+            "lithography",
+            "AI chips"
+        ]
+    },
+    {
+        "id": "economic-coercion",
+        "label": "Economic Coercion",
+        "type": "Theme",
+        "aliases": [
+            "economic coercion",
+            "trade coercion",
+            "weaponised interdependence",
+            "weaponized interdependence"
+        ]
+    },
+    {
+        "id": "undersea-cables",
+        "label": "Undersea Cables",
+        "type": "Infrastructure",
+        "aliases": [
+            "undersea cable",
+            "undersea cables",
+            "subsea cable",
+            "subsea cables"
+        ]
+    },
+    {
+        "id": "south-china-sea",
+        "label": "South China Sea",
+        "type": "Flashpoint",
+        "aliases": [
+            "South China Sea",
+            "Malacca Strait"
+        ]
+    }
+]

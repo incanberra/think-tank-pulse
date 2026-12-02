@@ -1,0 +1,135 @@
+name: Scan Think Tanks & Publish Briefing
+
+on:
+  schedule:
+    # Daily morning briefing at ~06:00 AEDT / 05:00 AEST (19:00 UTC)
+    - cron: "0 19 * * *"
+  workflow_dispatch:
+    inputs:
+      lookback_hours:
+        description: "Optional lookback override in hours (leave blank for strict unseen-only delta scan)"
+        required: false
+        type: string
+      render_only:
+        description: "Re-render static site from persisted SQLite state without polling think tanks"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "think-tank-pulse-pages"
+  cancel-in-progress: false
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+
+jobs:
+  scan-and-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout main application source
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore persistent SQLite deduplication ledger from scanner-state branch
+        run: |
+          mkdir -p data
+          if git ls-remote --exit-code --heads origin scanner-state >/dev/null 2>&1; then
+            git fetch origin scanner-state:scanner-state
+            git worktree add _state scanner-state
+            if [ -f _state/scanner.db ]; then
+              cp _state/scanner.db data/scanner.db
+              echo "Restored persistent scanner.db from scanner-state branch."
+            fi
+          else
+            echo "No scanner-state branch yet; initial 48h baseline will be created."
+          fi
+
+      - name: Run delta scan and compile static site
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL || 'z-ai/glm-5.3-flash' }}
+          TZ: Australia/Sydney
+        run: |
+          WORKFLOW_URL="${{ github.server_url }}/${{ github.repository }}/actions/workflows/scan_and_deploy.yml"
+          EXTRA_ARGS=(--graceful-ci)
+          if [ "${{ inputs.render_only }}" = "true" ]; then
+            EXTRA_ARGS+=(--render-only)
+          elif [ -n "${{ inputs.lookback_hours }}" ]; then
+            EXTRA_ARGS+=(--hours "${{ inputs.lookback_hours }}")
+          fi
+          python build_site.py --output-dir dist --workflow-url "$WORKFLOW_URL" "${EXTRA_ARGS[@]}"
+
+      - name: Persist updated SQLite deduplication ledger to scanner-state branch
+        run: |
+          if [ ! -f data/scanner.db ]; then
+            echo "No scanner.db found to persist."
+            exit 0
+          fi
+          if [ ! -d _state ]; then
+            git worktree add --detach _state
+            pushd _state
+            git checkout --orphan scanner-state
+            git rm -rf . >/dev/null 2>&1 || true
+            popd
+          fi
+          cp data/scanner.db _state/scanner.db
+          pushd _state
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scanner.db
+          if ! git diff --cached --quiet; then
+            git commit -m "Update think-tank seen ledger and scan history ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            for attempt in 1 2 3; do
+              git push origin scanner-state && break
+              echo "git push scanner-state attempt $attempt failed; retrying in $((attempt * 3))s..."
+              sleep $((attempt * 3))
+              git pull --rebase origin scanner-state || true
+            done
+          else
+            echo "scanner.db unchanged."
+          fi
+          popd
+          git worktree remove --force _state
+
+      - name: Publish static site directly to gh-pages branch
+        run: |
+          test -f dist/index.html
+          touch dist/.nojekyll
+          pushd dist
+          git init -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Publish Think Tank Economic Security Pulse ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          REMOTE_URL="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          pushed=0
+          for attempt in 1 2 3; do
+            if git push --force "$REMOTE_URL" gh-pages:gh-pages; then
+              pushed=1
+              break
+            fi
+            echo "git push gh-pages attempt $attempt failed; retrying in $((attempt * 4))s..."
+            sleep $((attempt * 4))
+          done
+          popd
+          if [ "$pushed" -ne 1 ]; then
+            echo "Failed to push gh-pages after 3 attempts."
+            exit 1
+          fi
+          echo "Published static site directly to gh-pages -> https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"

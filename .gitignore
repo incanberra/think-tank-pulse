@@ -1,0 +1,22 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local environment secrets
+.env
+
+# Runtime SQLite ledger, enrichment cache & generated reports
+data/
+reports/
+dist/
+.cache/
+.scanner_state/
+_state/
+
+# IDE & OS artefacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
