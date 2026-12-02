@@ -271,8 +271,11 @@ class TestFetcherAndSiteBuild(unittest.TestCase):
             self.assertTrue(reportPath.exists())
             htmlText = reportPath.read_text(encoding="utf-8")
             self.assertIn("Think Tank Economic Security Pulse", htmlText)
+            self.assertNotIn("<title>Latest Minerals News", htmlText)
             self.assertIn("Australia and Japan Expand Rare Earths Processing Pact", htmlText)
             self.assertIn("MAIN BRIEF", htmlText)
+            self.assertNotIn('<section class="watchlist-alerts-section', htmlText)
+            self.assertNotIn('id="alertsOnlyToggle"', htmlText)
 
             # 2. Verify multi-edition static site build for GitHub Pages
             build_site.buildStaticSite(

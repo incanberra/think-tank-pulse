@@ -319,7 +319,7 @@ def buildBriefingViewModel(
     """
     pillars = buildPillarDefinitions(pillarMeta)
     pillarLabels = {p["key"]: p["label"] for p in pillars}
-    activeWatchlist = loadWatchlist()
+    activeWatchlist: list[dict[str, Any]] = []
 
     pillarCounts: dict[str, int] = {key: 0 for key in PILLAR_ORDER}
     commodityCounter: Counter[str] = Counter()
@@ -385,17 +385,8 @@ def buildBriefingViewModel(
         whyItMatters = str(rawStory.get("whyItMatters") or "")
         publishedAt = str(rawStory.get("publishedAt") or "")
 
-        alertMatches = matchWatchlistAlerts(
-            [
-                headline,
-                summary,
-                whyItMatters,
-                *entities,
-                *(s["title"] for s in normalisedSources),
-            ],
-            watchlist=activeWatchlist,
-        )
-        isAlert = bool(alertMatches)
+        alertMatches: list[str] = []
+        isAlert = False
         domId = f"story-{rawStory.get('id') or (len(normalisedStories) + 1)}"
 
         # Precompute a single lowercased search string so client-side instant
@@ -583,7 +574,7 @@ def renderStandaloneReport(
     )
 
     renderedHtml = template.render(
-        pageTitle=f"Latest Minerals News{editionSuffix}",
+        pageTitle=f"Think Tank Economic Security Pulse{editionSuffix}",
         isStandalone=True,
         scanRun=scanRun,
         telemetryRun=scanRun or {},
